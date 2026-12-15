@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "spec-first-web-builder",
+  "version": "1.0.0",
+  "description": "Asks clarifying questions before building a website or app, confirms a plain-text spec, then reviews the generated code for security issues."
+}
