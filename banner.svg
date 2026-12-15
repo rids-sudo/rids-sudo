@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#1a0b2e"/>
+<stop offset="50%" stop-color="#2d1b4e"/>
+<stop offset="100%" stop-color="#0f0a1f"/>
+</linearGradient>
+<linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset="50%" stop-color="#ffffff" stop-opacity="0.22"/>
+<stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect width="1000" height="300" rx="24" fill="url(#bg)"/>
+<rect x="-400" y="-150" width="260" height="600" fill="url(#sweep)" transform="rotate(25 500 150)">
+<animate attributeName="x" values="-400;1200" dur="8s" repeatCount="indefinite"/>
+</rect>
+<rect x="120" y="40" width="760" height="220" rx="32" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.18"/>
+<rect x="760" y="30" width="180" height="120" rx="24" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15">
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -18;0 0" dur="10s" repeatCount="indefinite"/>
+</rect>
+<g transform="translate(500 120)">
+<g>
+<animateTransform attributeName="transform" type="scale" from="0 1" to="1 1" dur="1.6s" fill="freeze"/>
+<text x="0" y="0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="bold" fill="#ffffff">Rids</text>
+<text x="0" y="50" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#ddd6fe">IT Student who loves to explore, discover, and learn new technologies</text>
+</g>
+</g>
+</svg>
