@@ -18,4 +18,4 @@ I am an IT student who enjoys exploring new ideas, discovering how things work, 
 
 ## Contact
 
-[![GitHub](https://img.shields.io/badge/GitHub-rids--sudo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rids-sudo)
+[![GitHub](https://img.shields.io/badge/GitHub-rids--sudo-181717?style=flat&logo=github&logoColor=white)](https://github.com/rids-sudo) [![X](https://img.shields.io/badge/X-Rids1291-000000?style=flat&logo=x&logoColor=white)](https://x.com/Rids1291)
