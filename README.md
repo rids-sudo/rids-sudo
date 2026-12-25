@@ -18,4 +18,4 @@ I am an IT student who enjoys exploring new ideas, discovering how things work, 
 
 ## Contact
 
-<div align="center"><a href="https://github.com/rids-sudo"><img src="github-pill.svg" alt="GitHub"/></a> <a href="https://x.com/Rids1291"><img src="x-pill.svg" alt="X"/></a> <a href="https://www.reddit.com/user/Rids_12/"><img src="reddit-pill.svg" alt="Reddit"/></a></div>
+<div align="center"><a href="https://github.com/rids-sudo"><img src="github-pill.svg" alt="GitHub"/></a> <a href="https://x.com/Rids1291"><img src="x-pill.svg" alt="X"/></a> <a href="https://www.reddit.com/user/Rids_12/"><img src="reddit-pill.svg" alt="Reddit"/></a> <a href="mailto:ridencanuday15@gmail.com"><img src="email-pill.svg" alt="Email"/></a></div>
